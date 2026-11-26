@@ -1,28 +1,50 @@
 # Shivendra Mishra
-Full-stack engineer building on Solana, Rust, and the web. I ship on-chain systems and developer tools, and I care most about correctness, code that holds up when real money is on the line. Based in India.
 
-**Recent:** built Epoch, a non-custodial on-chain protocol on Solana. I built the core Anchor program (funds, vaults, settlement), a Rust backend and indexer, a real-time WebSocket layer, and the Next.js front end. Selections stay encrypted until lock via Arcium MPC, and all funds are controlled by program PDAs with conservation checks enforced on-chain. Live on mainnet, settled real user funds with no fund loss. Did a total of >3k$ volume on mainnet.
+**Full-stack & systems engineer · Rust · TypeScript · Solana**
 
-**Now:** going deeper on systems and low-level Rust and learning about AI/ML.
+I build real-time backends, on-chain systems and low-level Rust, with a focus on code that stays correct when real money is on the line. Based in India and open to **full-stack, Solana, and systems engineering roles** (remote preferred).
 
-## Code
-- [hoist](https://github.com/shibu0x/hoist). Terminal-first Google Drive CLI written in Rust. Upload, browse, download, and delete files without leaving the terminal, with resumable uploads and downloads that recover from interrupted transfers.
-- [async-runtime](https://github.com/shibu0x/async-runtime). A minimal async runtime written from scratch in Rust, no dependencies beyond libc. Hand-built `Future`/`Waker` from a raw `RawWakerVTable`, a `kqueue` reactor with raw `unsafe` FFI to the kernel, timer futures, and an async TCP echo server. Blocks in `kevent` while idle, so it uses 0.0% CPU where a busy-poll loop burns a full core. Built to understand how async actually works at the syscall boundary.
-- [veiled](https://github.com/shibu0x/veiled). Local-first terminal password manager in Rust. Argon2id key derivation, XChaCha20-Poly1305 authenticated encryption, explicit memory zeroization, no network dependency. Published on crates.io.
-- [rsocket](https://github.com/shibu0x/rsocket). The WebSocket protocol implemented from raw TCP in Rust. Frame parsing and HTTP upgrade handling, built to understand the wire byte by byte.
-- [order-matching-engine](https://github.com/shibu0x/order-matching-assingment). Matching engine in Rust: Redis-backed order queue, in-memory book with price-time priority, partial fills, real-time fills over WebSocket. Designed to avoid double-matching across API instances.
-- [solx](https://github.com/shibu0x/solana-transaction-analyzer). Compute-unit profiler for Solana mainnet transactions. Groups execution by instruction and flags CU hotspots.
-- [kickoff](https://github.com/shibu0x/kickoff). A telegram bot that turns any group chat into a mini sportsbook for the World Cup.
-- [Nexus](https://github.com/shibu0x/nexus402). An AI-powered DeFi trading agent built on Cronos blockchain, featuring x402 micropayments for premium market data and seamless token swaps.
+[shivendra.cc](https://shivendra.cc) · [LinkedIn](https://linkedin.com/in/shibu0x) · [X](https://x.com/shibu0x) · [Medium](https://medium.com/@shibu0x) · [shivendramishra.sm93@gmail.com](mailto:shivendramishra.sm93@gmail.com)
 
-  
-Merged contributions to Solana ecosystem repos: [Solana Foundation Explorer](https://github.com/solana-foundation/explorer/pull/640), [Surfpool](https://github.com/solana-foundation/surfpool/pull/418), and [wallet-ui](https://github.com/wallet-ui/wallet-ui/pull/341).
+---
 
-## Writing
-- ["I Thought Encryption Was Enough. It Wasn't."](https://medium.com/@shibu0x/i-thought-encryption-was-enough-it-wasnt-99aa3ce4f5bc) on Medium.
+### Selected work
 
-  
-## Contact
-[shivendramishra.sm93@gmail.com](mailto:shivendramishra.sm93@gmail.com) · [shivendra.cc](https://shivendra.cc) · [X](https://x.com/shibu0x) · [LinkedIn](https://linkedin.com/in/shibu0x)
+| Project | What it is | Stack |
+|---|---|---|
+| [**async-runtime**](https://github.com/shibu0x/async-runtime) | Async runtime from scratch with no dependencies beyond libc. Hand-built `Waker`/`RawWakerVTable` and a `kqueue` reactor over raw FFI. Blocks in `kevent` when idle, so it uses **0% CPU** where busy-polling burns a full core. | Rust, libc |
+| [**veiled**](https://github.com/shibu0x/veiled) | Local-first terminal password manager. Argon2id, XChaCha20-Poly1305, zeroized memory, never touches the network. `cargo install veiled` · **40+ ★** | Rust, crypto |
+| [**rsocket**](https://github.com/shibu0x/rsocket) | WebSocket protocol built from raw TCP: HTTP upgrade and frame parsing, byte by byte. | Rust, networking |
+| [**order-matching**](https://github.com/shibu0x/order-matching) | Distributed matching engine: price-time priority, partial fills, Redis-backed queue, fills streamed over WebSocket, and no double-matching across API instances. | Rust, Axum, Redis |
+| [**arcus**](https://github.com/shibu0x/arcus) *(in progress)* | Central limit order book engine: `BTreeMap` price levels, integer fixed-point prices, price-time priority with partial fills, and book-invariant checks covered by matching tests. | Rust |
+| [**hoist**](https://github.com/shibu0x/hoist) | Terminal-first Google Drive client. Interrupted uploads and downloads resume where they stopped. | Rust, CLI |
+| [**solx**](https://github.com/shibu0x/solana-transaction-analyzer) | Compute-unit profiler for Solana mainnet transactions. Breaks CU use down per instruction and flags hotspots. | Rust, Solana |
+| [**kickoff**](https://github.com/shibu0x/kickoff) | Telegram bot that turns any group chat into a mini sportsbook for the World Cup. | TypeScript, Telegram |
+| [**checkgit**](https://github.com/shibu0x/checkgit) | GitHub stats in your terminal. **7 ★** | Rust, CLI |
 
-Looking for: full-stack, Solana, or system engineering roles.
+More on my [repositories page](https://github.com/shibu0x?tab=repositories).
+
+---
+
+### Open source
+Merged PRs to [Solana Foundation Explorer](https://github.com/solana-foundation/explorer/pull/640), [Surfpool](https://github.com/solana-foundation/surfpool/pull/418) and [wallet-ui](https://github.com/wallet-ui/wallet-ui/pull/341).
+
+### Recognition
+- **4× hackathon winner**, including the Solana Privacy Hackathon and the Arcium side track
+- **3× grant recipient**: Superteam and the Solana Foundation
+- Selected for the **Rektoff Rust security bootcamp** (one of 75 Solana engineers)
+- **2× Turbin3 graduate**
+
+### Writing
+- [How I Almost Got Hacked by a Job Assessment](https://medium.com/@shibu0x/how-i-almost-got-hacked-by-a-job-assessment-5ef44ce67a1e)
+- [I Thought Bitcoin Was Private. It Wasn't.](https://medium.com/@shibu0x/i-thought-bitcoin-was-private-it-wasnt-a51f2e042356)
+- [I Thought Encryption Was Enough. It Wasn't.](https://medium.com/@shibu0x/i-thought-encryption-was-enough-it-wasnt-99aa3ce4f5bc)
+- [The LUNA/UST Death Spiral](https://medium.com/@shibu0x)
+
+### Stack
+- **Languages:** Rust · TypeScript · Python · Solidity
+- **Backend:** Axum · Node.js · PostgreSQL · Redis · WebSockets · Docker
+- **On-chain:** Solana · Anchor · Metaplex Bubblegum · Arcium MPC
+- **Frontend:** Next.js · React · React Native · Tailwind
+
+**Now:** going deeper into systems programming and low-level Rust, and learning AI/ML.
